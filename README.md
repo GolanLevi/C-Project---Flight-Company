@@ -10,19 +10,23 @@ Built as a course project for **Advanced C++ (10216)** at the College of Managem
 [![Visual Studio](https://img.shields.io/badge/Visual_Studio-2017+-5C2D91?logo=visualstudio&logoColor=white)](https://visualstudio.microsoft.com)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
+[🇮🇱 לקריאה בעברית (Hebrew Version)](README_HE.md)
+
 </div>
 
 ---
 
 ## 📌 About
 
-This project models a flight company with crew members, planes, and flights. It was developed across 4 iterative stages, each introducing new C++ concepts:
+I built this project as part of an advanced C++ course. It was developed in 4 stages over a semester, and each stage added a new layer of complexity. The idea is to model a flight company — planes, crew, flights — and implement everything we learned in class on a real working system.
 
-1. **Part 1–2** — Basic classes with operator overloading and dynamic memory management
+What I like about this project is that it touches almost every major C++ topic in one place. It's not just theory exercises — it's a complete system where inheritance, exceptions, file I/O, and design patterns all work together.
+
+### How the project evolved:
+
+1. **Parts 1–2** — Basic classes with operator overloading and manual memory management
 2. **Part 3** — Inheritance and polymorphism (Pilot, Host, Cargo Plane)
-3. **Part 4** — Custom exception handling, file I/O, and the Factory design pattern
-
-The focus was on building a clean class hierarchy that demonstrates core OOP principles in C++, including proper memory management without smart pointers.
+3. **Part 4** — Custom exception hierarchy, file persistence, and the Factory design pattern
 
 ---
 
